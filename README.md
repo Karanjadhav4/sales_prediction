@@ -62,7 +62,7 @@ Analyzes high-value or frequent buyers.
 
 Determines high-margin products or categories.
 ## 6.Example:
-![sales Analysis]()
+![sales Analysis](https://github.com/Karanjadhav4/sales_prediction/blob/main/Screenshot%202025-12-19%20170758.png)
 
 ## 7. How to Use 📝
 
